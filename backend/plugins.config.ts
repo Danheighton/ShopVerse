@@ -83,6 +83,17 @@ const pluginsConfig: PluginManifest = {
       workspacePath: './plugins/shopverse-us/src',
       enabled: false,
     },
+    {
+      // Australia region pack — GST TaxStrategy (10% flat nationwide, 0% on
+      // GST-free supplies), AUD formatting and state/postcode validation.
+      // DISABLED by default: TaxStrategy is single-mode, so an Australia
+      // operator sets enabled:true here and enabled:false on plugin-india
+      // and plugin-us above.
+      id: '@shopverse/plugin-australia',
+      source: 'workspace',
+      workspacePath: './plugins/shopverse-au/src',
+      enabled: false,
+    },
   ],
 };
 
