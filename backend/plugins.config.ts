@@ -83,6 +83,17 @@ const pluginsConfig: PluginManifest = {
       workspacePath: './plugins/shopverse-us/src',
       enabled: false,
     },
+    {
+      // Indonesia region pack — PPN TaxStrategy (11% standard, 12% luxury,
+      // 0% exempt categories), IDR formatting and address validation.
+      // DISABLED by default: TaxStrategy is single-mode, so an Indonesia
+      // operator sets enabled:true here and enabled:false on plugin-india
+      // and plugin-us above.
+      id: '@shopverse/plugin-indonesia',
+      source: 'workspace',
+      workspacePath: './plugins/shopverse-id/src',
+      enabled: false,
+    },
   ],
 };
 
