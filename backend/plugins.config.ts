@@ -83,6 +83,18 @@ const pluginsConfig: PluginManifest = {
       workspacePath: './plugins/shopverse-us/src',
       enabled: false,
     },
+    {
+      // Canada region pack — GST/HST/PST/QST TaxStrategy, per province
+      // (HST 13% ON / 15% NB, NL, NS, PE; GST 5% + QST 9.975% QC;
+      // GST 5% + PST BC, MB, SK; GST 5% only AB, NT, NU, YT).
+      // DISABLED by default: TaxStrategy is single-mode, so a Canada
+      // operator sets enabled:true here and enabled:false on plugin-india
+      // and plugin-us above.
+      id: '@shopverse/plugin-canada',
+      source: 'workspace',
+      workspacePath: './plugins/shopverse-ca/src',
+      enabled: false,
+    },
   ],
 };
 
